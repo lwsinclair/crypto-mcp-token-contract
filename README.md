@@ -1,3 +1,5 @@
+[![MSeeP.ai Security Assessment Badge](https://mseep.net/pr/hive-intel-crypto-mcp-token-contract-badge.png)](https://mseep.ai/app/hive-intel-crypto-mcp-token-contract)
+
 # Hive MCP Token & Contract Data
 
 ## Overview
